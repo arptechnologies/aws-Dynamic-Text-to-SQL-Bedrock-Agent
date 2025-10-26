@@ -1,0 +1,62 @@
+[
+  {
+    "name": "productos",
+    "columns": [
+      {
+        "name": "cliente",
+        "type": "int",
+        "comment": "Identificador único del cliente."
+      },
+      {
+        "name": "nombre",
+        "type": "string",
+        "comment": "Nombre completo del cliente."
+      },
+      {
+        "name": "cuenta",
+        "type": "string",
+        "comment": "Número de cuenta asociado al cliente."
+      },
+      {
+        "name": "tipo_docu1",
+        "type": "string",
+        "comment": "Tipo de documento del cliente (por ejemplo: CED, PAS, RUC)."
+      },
+      {
+        "name": "documento1",
+        "type": "string",
+        "comment": "Número de documento de identidad del cliente."
+      },
+      {
+        "name": "cod_tipoproducto",
+        "type": "string",
+        "comment": "Código que identifica el tipo de producto financiero."
+      },
+      {
+        "name": "desc_subproducto",
+        "type": "string",
+        "comment": "Descripción del subproducto financiero."
+      },
+      {
+        "name": "saldo_actual",
+        "type": "double",
+        "comment": "Saldo actual asociado al producto o cuenta del cliente."
+      },
+      {
+        "name": "fuenteorigen",
+        "type": "string",
+        "comment": "Fuente o sistema de origen de los datos."
+      },
+      {
+        "name": "clasificacion",
+        "type": "string",
+        "comment": "Clasificación del cliente o de la cuenta (por ejemplo: ACTIVO, INACTIVO)."
+      },
+      {
+        "name": "margen_financiero_bruto",
+        "type": "double",
+        "comment": "Valor del margen financiero bruto asociado al cliente o cuenta."
+      }
+    ]
+  }
+]
